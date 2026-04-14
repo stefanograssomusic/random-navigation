@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Redirect</title>
+</head>
+<body>
+
+<script>
+const pages = [
+  '/s-olo-s',
+  '/solo-projects',
+  '/bio',
+  '/circles',
+  '/collaborative-projects2',
+  '/compositions',
+  '/conserere',
+  '/dance-and-theater',
+  '/edu',
+  '/induction',
+  '/open-sound-assembly',
+  '/repercussion',
+  '/discography',
+  '/contacts',
+  '/iiaasp'
+];
+
+const base = "https://stefanograssomusic.wordpress.com";
+
+const i = Math.floor(Math.random() * pages.length);
+
+window.location.href = base + pages[i];
+</script>
+
+</body>
+</html>
